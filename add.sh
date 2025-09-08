@@ -1,3 +1,4 @@
 #!/bin/bash
 
-echo "addmyforkmorechanges"
+
+echo "addmyfork new branch"
